@@ -2,6 +2,10 @@
 
 A narrow monospace for code by Curly Design. Version 1.000.
 
+<img src="images/specimen.png" width="800" alt="Curly Mono: the name in SemiBold, the three weights, and the alphabet, figures and symbols in Regular">
+
+<img src="images/code.png" width="800" alt="A TypeScript sample set in Curly Mono with IDE syntax colours">
+
 Built on [Iosevka](https://github.com/be5invis/Iosevka) by Renzhi Li and [Ioskeley Mono](https://github.com/ahatem/IoskeleyMono) by Ahmed Hatem.
 
 ## Files

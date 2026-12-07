@@ -16,8 +16,36 @@ Built on [Iosevka](https://github.com/be5invis/Iosevka) by Renzhi Li and [Ioskel
 | `fonts/CurlyMono-Regular.ttf` | Regular (400) |
 | `fonts/CurlyMono-Medium.ttf` | Medium (500) |
 | `fonts/CurlyMono-SemiBold.ttf` | SemiBold (600) |
+| `fonts/web/CurlyMono-*.woff2` | The three weights for the web (about 55 KB each) |
 
 Install either the `.ttc` or the three `.ttf` files, not both.
+
+## On the web
+
+```css
+@font-face {
+  font-family: "Curly Mono";
+  src: url("fonts/web/CurlyMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Curly Mono";
+  src: url("fonts/web/CurlyMono-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Curly Mono";
+  src: url("fonts/web/CurlyMono-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+code, pre {
+  font-family: "Curly Mono", ui-monospace, monospace;
+}
+```
 
 ## Licence
 

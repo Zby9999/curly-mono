@@ -49,4 +49,4 @@ code, pre {
 
 ## Licence
 
-SIL Open Font License 1.1, see [OFL.txt](OFL.txt).
+SIL Open Font License 1.1, see [OFL.txt](OFL.txt). "Curly Mono" is a Reserved Font Name: a modified version must use a different name.

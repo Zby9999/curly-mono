@@ -1,8 +1,8 @@
 # Curly Mono
 
-A narrow monospace for code by Curly Design. Version 1.000.
+A narrow monospace for code by Curly Design. [Version 1.004](https://github.com/Zby9999/curly-mono/releases/tag/v1.004) · [Live specimen](https://curly-mono.vercel.app/)
 
-<img src="images/specimen.png" width="800" alt="Curly Mono: the name in SemiBold, the three weights, and the alphabet, figures and symbols in Regular">
+<img src="images/specimen.png" width="800" alt="Curly Mono in Regular, Medium and SemiBold, with letters, figures and symbols in Regular">
 
 <img src="images/code.png" width="800" alt="A TypeScript sample set in Curly Mono with IDE syntax colours">
 
@@ -16,9 +16,9 @@ Built on [Iosevka](https://github.com/be5invis/Iosevka) by Renzhi Li and [Ioskel
 | `fonts/CurlyMono-Regular.ttf` | Regular (400) |
 | `fonts/CurlyMono-Medium.ttf` | Medium (500) |
 | `fonts/CurlyMono-SemiBold.ttf` | SemiBold (600) |
-| `fonts/web/CurlyMono-*.woff2` | The three weights for the web (about 55 KB each) |
+| `fonts/web/CurlyMono-*.woff2` | The three weights for the web (about 81 KB each) |
 
-Install either the `.ttc` or the three `.ttf` files, not both.
+Install `CurlyMono.ttc` for all three weights or choose individual `.ttf` files.
 
 ## On the web
 
